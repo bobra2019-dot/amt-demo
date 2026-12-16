@@ -1,0 +1,3 @@
+amt.sqlite*
+__pycache__/
+.env
